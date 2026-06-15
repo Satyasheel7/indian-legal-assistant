@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ctransformers
+sentence-transformers
+faiss-cpu
+huggingface_hub
+pymongo
+slowapi
+numpy
+python-dotenv
